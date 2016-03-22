@@ -1,12 +1,12 @@
 Loosely based off of bootstrap, the URMC Grid is a 12 column system that allows for rapid development of new layouts/templates in Kentico. 
 <h2>Markup</h2>
 The 'div' element can be used in place of the semantic elements if needed. When using an <aside>, only the "col" class is needed. 
-    <pre>
-    <div class="row">
-        <div class="col-{Replace w/number of columns in row} col"> 
-            <!-- Content -->
-        </div >
-    </div >
+ <pre>
+	&lt;div class="row"&gt;
+		&lt;div class="col-{Replace w/number of columns in row} col"&gt; 
+			&lt;!-- Content --&gt;
+		&lt;/div &gt;
+	&lt;/div &gt;
 </pre>
 
 <h2>Adjustable Variables</h2>
